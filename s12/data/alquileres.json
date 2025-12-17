@@ -1,0 +1,646 @@
+[
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 25.2,
+      "descripcion": "Cancha de tenis en ladrillo inspirada en el iconico circuito de Monza",
+      "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+      "ancho": 4.5,
+      "largo": 5.6,
+      "valorHora": 7000,
+      "id": "MONZA",
+      "tipoCancha": "LADRILLO"
+    },
+    "socio": {
+      "direccion": "Calle 21 #11-03, Cali, Valle del Cuaca",
+      "id": "PQQD6",
+      "telefono": "315 445 6783",
+      "nombre": "Andrés Felipe Rincón"
+    },
+    "valorAlquiler": 7000,
+    "fechaHoraInicio": "2025-04-01T12:00",
+    "id": "ZX1V2",
+    "fechaHoraFin": "2025-04-01T13:00"
+  },
+  {
+    "horas": 4,
+    "instalacionDeportiva": {
+      "area": 406,
+      "descripcion": "Piscina semiolímpica para entrenamientos de equipos de al menos 3 personas",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 14,
+      "largo": 29,
+      "valorHora": 15000,
+      "id": "LRDTT",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Avenida 3N #34-15, Cali, Valle del Cauca",
+      "id": "00TTL",
+      "telefono": "300 665 8821",
+      "nombre": "María Fernanda Torres"
+    },
+    "valorAlquiler": 60000,
+    "fechaHoraInicio": "2025-05-01T10:00",
+    "id": "H4FCM",
+    "fechaHoraFin": "2025-05-01T14:00"
+  },
+  {
+    "horas": 4,
+    "instalacionDeportiva": {
+      "area": 6,
+      "descripcion": "Piscina no Olimpica sencilla para tardes familiares.",
+      "tipoInstalacion": "Piscina no Olímpica",
+      "ancho": 2,
+      "largo": 3,
+      "valorHora": 15000,
+      "id": "0U4SL",
+      "olimpica": false
+    },
+    "socio": {
+      "direccion": "Calle 40 #23-12, Pereira, Risaralda",
+      "id": "SO612",
+      "telefono": "312 508 6671",
+      "nombre": "Valentina Ruiz Mejía Ramírez"
+    },
+    "valorAlquiler": 60000,
+    "fechaHoraInicio": "2025-04-13T13:00",
+    "id": "LGWGJ",
+    "fechaHoraFin": "2025-04-13T17:00"
+  },
+  {
+    "horas": 2,
+    "instalacionDeportiva": {
+      "area": 5.6,
+      "descripcion": "Piscina no Olimpica infantil para maximo 40 personas.",
+      "tipoInstalacion": "Piscina no Olímpica",
+      "ancho": 2,
+      "largo": 2.8,
+      "valorHora": 15000,
+      "id": "HLOAN",
+      "olimpica": false
+    },
+    "socio": {
+      "direccion": "Carrera 9 #16-80, Manizales, Caldas",
+      "id": "SO452",
+      "telefono": "301 772 5493",
+      "nombre": "Santiago Andrés Pérez"
+    },
+    "valorAlquiler": 30000,
+    "fechaHoraInicio": "2025-05-22T07:00",
+    "id": "AL505",
+    "fechaHoraFin": "2025-05-22T09:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 2.16,
+      "descripcion": "Cancha de entrenamiento con superficie de ladrillo",
+      "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+      "ancho": 1.2,
+      "largo": 1.8,
+      "valorHora": 7000,
+      "id": "OGCF8",
+      "tipoCancha": "LADRILLO"
+    },
+    "socio": {
+      "direccion": "Avenida 3N #34-15, Cali, Valle del Cauca",
+      "id": "00TTL",
+      "telefono": "300 665 8821",
+      "nombre": "María Fernanda Torres"
+    },
+    "valorAlquiler": 7000,
+    "fechaHoraInicio": "2025-05-21T10:00",
+    "id": "AL594",
+    "fechaHoraFin": "2025-05-21T11:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 5.550000000000001,
+      "descripcion": "Cancha profesional para torneos múltiples, techada",
+      "graderia": true,
+      "tipoInstalacion": "Cancha multipróposito",
+      "ancho": 1.5,
+      "largo": 3.7,
+      "valorHora": 5000,
+      "id": "UI8KY"
+    },
+    "socio": {
+      "direccion": "Carrera 9 #16-80, Manizales, Caldas",
+      "id": "SO452",
+      "telefono": "301 772 5493",
+      "nombre": "Santiago Andrés Pérez"
+    },
+    "valorAlquiler": 5000,
+    "fechaHoraInicio": "2025-05-23T11:00",
+    "id": "AL322",
+    "fechaHoraFin": "2025-05-23T12:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 11.61,
+      "descripcion": "Cancha recreativa para tenis amateur en cemento",
+      "tipoInstalacion": "Tipo: Otros tipos de superficie",
+      "ancho": 2.7,
+      "largo": 4.3,
+      "valorHora": 7000,
+      "id": "VOKVO",
+      "tipoCancha": "OTRO"
+    },
+    "socio": {
+      "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+      "id": "SO320",
+      "telefono": "312 443 2250",
+      "nombre": "Carlos Alberto Lozada"
+    },
+    "valorAlquiler": 7000,
+    "fechaHoraInicio": "2025-05-22T17:00",
+    "id": "AL709",
+    "fechaHoraFin": "2025-05-22T18:00"
+  },
+  {
+    "horas": 6,
+    "instalacionDeportiva": {
+      "area": 12,
+      "descripcion": "Cancha multiproposito con graderia y una mini cancha de arena",
+      "graderia": true,
+      "tipoInstalacion": "Cancha multipróposito",
+      "ancho": 3,
+      "largo": 4,
+      "valorHora": 5000,
+      "id": "BAHRE"
+    },
+    "socio": {
+      "direccion": "Calle 40 #23-12, Pereira, Risaralda",
+      "id": "SO612",
+      "telefono": "312 508 6671",
+      "nombre": "Valentina Ruiz Mejía Ramírez"
+    },
+    "valorAlquiler": 30000,
+    "fechaHoraInicio": "2025-05-23T10:00",
+    "id": "AL043",
+    "fechaHoraFin": "2025-05-23T15:30"
+  },
+  {
+    "horas": 3,
+    "instalacionDeportiva": {
+      "area": 25.2,
+      "descripcion": "Cancha de tenis en ladrillo inspirada en el iconico circuito de Monza",
+      "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+      "ancho": 4.5,
+      "largo": 5.6,
+      "valorHora": 7000,
+      "id": "MONZA",
+      "tipoCancha": "LADRILLO"
+    },
+    "socio": {
+      "direccion": "Carrera 45 #102-33, Bogotá D.C.",
+      "id": "SO494",
+      "telefono": "310 456 7890",
+      "nombre": "Laura Camila Rodríguez"
+    },
+    "valorAlquiler": 21000,
+    "fechaHoraInicio": "2025-05-23T13:00",
+    "id": "AL221",
+    "fechaHoraFin": "2025-05-23T16:00"
+  },
+  {
+    "horas": 4,
+    "instalacionDeportiva": {
+      "area": 4.5,
+      "descripcion": "Pisicina prueba para largo mas pequeño que ancho",
+      "tipoInstalacion": "Piscina no Olímpica",
+      "ancho": 1.5,
+      "largo": 3,
+      "valorHora": 15000,
+      "id": "SN405",
+      "olimpica": false
+    },
+    "socio": {
+      "direccion": "Calle 40 #23-12, Pereira, Risaralda",
+      "id": "SO612",
+      "telefono": "312 508 6671",
+      "nombre": "Valentina Ruiz Mejía Ramírez"
+    },
+    "valorAlquiler": 60000,
+    "fechaHoraInicio": "2024-09-22T14:00",
+    "id": "AL420",
+    "fechaHoraFin": "2024-09-22T18:00"
+  },
+  {
+    "horas": 3,
+    "instalacionDeportiva": {
+      "area": 120,
+      "descripcion": "Piscina olímpica para entrenamiento general",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 10,
+      "largo": 12,
+      "valorHora": 15000,
+      "id": "NOSF2",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Cra 12 #15-06, Buga, Valle del Cauca",
+      "id": "ABC22",
+      "telefono": "3007896541",
+      "nombre": "John D. Carmack"
+    },
+    "valorAlquiler": 45000,
+    "fechaHoraInicio": "2025-04-07T08:00",
+    "id": "AL509",
+    "fechaHoraFin": "2025-04-07T11:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 65.7,
+      "descripcion": "Cancha clásica de tierra batida para torneos locales",
+      "tipoInstalacion": "Tipo: Otros tipos de superficie",
+      "ancho": 7.3,
+      "largo": 9,
+      "valorHora": 7000,
+      "id": "RAWRA",
+      "tipoCancha": "OTRO"
+    },
+    "socio": {
+      "direccion": "Carrera 45 #102-33, Bogotá D.C.",
+      "id": "SO494",
+      "telefono": "310 456 7890",
+      "nombre": "Laura Camila Rodríguez"
+    },
+    "valorAlquiler": 7000,
+    "fechaHoraInicio": "2025-03-21T13:00",
+    "id": "AL156",
+    "fechaHoraFin": "2025-03-21T14:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 7767,
+      "descripcion": "Prueba para piscina olimpica",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 86.3,
+      "largo": 90,
+      "valorHora": 15000,
+      "id": "SN016",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Demacia",
+      "id": "SO327",
+      "telefono": "302 228 9100",
+      "nombre": "Garen of Demacia"
+    },
+    "valorAlquiler": 15000,
+    "fechaHoraInicio": "2025-05-25T17:00",
+    "id": "AL168",
+    "fechaHoraFin": "2025-05-25T18:00"
+  },
+  {
+    "horas": 2,
+    "instalacionDeportiva": {
+      "area": 1.9500000000000002,
+      "descripcion": "Piscina no Olimpica infantil",
+      "tipoInstalacion": "Piscina no Olímpica",
+      "ancho": 1.3,
+      "largo": 1.5,
+      "valorHora": 15000,
+      "id": "SN095",
+      "olimpica": false
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Demacia",
+      "id": "SO327",
+      "telefono": "302 228 9100",
+      "nombre": "Garen of Demacia"
+    },
+    "valorAlquiler": 30000,
+    "fechaHoraInicio": "2025-05-28T11:00",
+    "id": "AL611",
+    "fechaHoraFin": "2025-05-28T12:05"
+  },
+  {
+    "horas": 4,
+    "instalacionDeportiva": {
+      "area": 24.75,
+      "descripcion": "Piscina olímpica para entrenamiento general",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 4.5,
+      "largo": 5.5,
+      "valorHora": 15000,
+      "id": "GLID4",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Calle 72 #10-15, Bogotá D.C.",
+      "id": "S0020",
+      "telefono": "310 456 7890",
+      "nombre": "Laura Rodríguez"
+    },
+    "valorAlquiler": 60000,
+    "fechaHoraInicio": "2025-05-28T11:00",
+    "id": "AL306",
+    "fechaHoraFin": "2025-05-28T14:05"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 2.8800000000000003,
+      "descripcion": "Prueba para alquiler nada más.",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 1.6,
+      "largo": 1.8,
+      "valorHora": 15000,
+      "id": "SN186",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Calle 72 #10-15, Bogotá D.C.",
+      "id": "S0020",
+      "telefono": "310 456 7890",
+      "nombre": "Laura Rodríguez"
+    },
+    "valorAlquiler": 15000,
+    "fechaHoraInicio": "2025-05-28T11:00",
+    "id": "AL705",
+    "fechaHoraFin": "2025-05-28T12:00"
+  },
+  {
+    "horas": 6,
+    "instalacionDeportiva": {
+      "area": 48.51,
+      "descripcion": "Cancha profesional de tennis en tierra batida",
+      "tipoInstalacion": "Tipo: Otros tipos de superficie",
+      "ancho": 6.3,
+      "largo": 7.7,
+      "valorHora": 7000,
+      "id": "EI43R",
+      "tipoCancha": "OTRO"
+    },
+    "socio": {
+      "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+      "id": "SO320",
+      "telefono": "312 443 2250",
+      "nombre": "Carlos Alberto Lozada"
+    },
+    "valorAlquiler": 42000,
+    "fechaHoraInicio": "2025-05-23T10:00",
+    "id": "AL567",
+    "fechaHoraFin": "2025-05-23T15:30"
+  },
+  {
+    "horas": 3,
+    "instalacionDeportiva": {
+      "area": 3.1500000000000004,
+      "descripcion": "Cancha tennis de ladrillo",
+      "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+      "ancho": 1.5,
+      "largo": 2.1,
+      "valorHora": 7000,
+      "id": "SN143",
+      "tipoCancha": "LADRILLO"
+    },
+    "socio": {
+      "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+      "id": "SO320",
+      "telefono": "312 443 2250",
+      "nombre": "Carlos Alberto Lozada"
+    },
+    "valorAlquiler": 21000,
+    "fechaHoraInicio": "2025-05-29T13:00",
+    "id": "AL387",
+    "fechaHoraFin": "2025-05-29T15:04"
+  },
+  {
+    "horas": 5,
+    "instalacionDeportiva": {
+      "area": 12,
+      "descripcion": "Cancha multiproposito con graderia y una mini cancha de arena",
+      "graderia": true,
+      "tipoInstalacion": "Cancha multipróposito",
+      "ancho": 3,
+      "largo": 4,
+      "valorHora": 5000,
+      "id": "BAHRE"
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Demacia",
+      "id": "SO327",
+      "telefono": "302 228 9100",
+      "nombre": "Garen of Demacia"
+    },
+    "valorAlquiler": 25000,
+    "fechaHoraInicio": "2025-05-23T15:30",
+    "id": "AL237",
+    "fechaHoraFin": "2025-05-23T20:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 2.8800000000000003,
+      "descripcion": "Prueba para alquiler nada más.",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 1.6,
+      "largo": 1.8,
+      "valorHora": 15000,
+      "id": "SN186",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Demacia",
+      "id": "SO327",
+      "telefono": "302 228 9100",
+      "nombre": "Garen of Demacia"
+    },
+    "valorAlquiler": 15000,
+    "fechaHoraInicio": "2025-05-29T15:00",
+    "id": "AL712",
+    "fechaHoraFin": "2025-05-29T16:00"
+  },
+  {
+    "horas": 2,
+    "instalacionDeportiva": {
+      "area": 5.6,
+      "descripcion": "Piscina no Olimpica infantil para maximo 40 personas.",
+      "tipoInstalacion": "Piscina no Olímpica",
+      "ancho": 2,
+      "largo": 2.8,
+      "valorHora": 15000,
+      "id": "HLOAN",
+      "olimpica": false
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Demacia",
+      "id": "SO327",
+      "telefono": "302 228 9100",
+      "nombre": "Garen of Demacia"
+    },
+    "valorAlquiler": 30000,
+    "fechaHoraInicio": "2025-05-29T15:00",
+    "id": "AL673",
+    "fechaHoraFin": "2025-05-29T17:00"
+  },
+  {
+    "horas": 6,
+    "instalacionDeportiva": {
+      "area": 2.8800000000000003,
+      "descripcion": "Prueba para alquiler nada más.",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 1.6,
+      "largo": 1.8,
+      "valorHora": 15000,
+      "id": "SN186",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+      "id": "SO320",
+      "telefono": "312 443 2250",
+      "nombre": "Carlos Alberto Lozada"
+    },
+    "valorAlquiler": 90000,
+    "fechaHoraInicio": "2025-05-23T10:00",
+    "id": "AL280",
+    "fechaHoraFin": "2025-05-23T15:30"
+  },
+  {
+    "horas": 7,
+    "instalacionDeportiva": {
+      "area": 2.8800000000000003,
+      "descripcion": "Prueba para alquiler nada más.",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 1.6,
+      "largo": 1.8,
+      "valorHora": 15000,
+      "id": "SN186",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Demacia",
+      "id": "SO327",
+      "telefono": "302 228 9100",
+      "nombre": "Garen of Demacia"
+    },
+    "valorAlquiler": 105000,
+    "fechaHoraInicio": "2025-05-30T11:00",
+    "id": "AL119",
+    "fechaHoraFin": "2025-05-30T18:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 2.8800000000000003,
+      "descripcion": "Prueba para alquiler nada más.",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 1.6,
+      "largo": 1.8,
+      "valorHora": 15000,
+      "id": "SN186",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Noxus",
+      "id": "SO877",
+      "telefono": "302 228 9100",
+      "nombre": "Darius of Noxus"
+    },
+    "valorAlquiler": 15000,
+    "fechaHoraInicio": "2025-05-30T10:00",
+    "id": "AL963",
+    "fechaHoraFin": "2025-05-30T11:00"
+  },
+  {
+    "horas": 6,
+    "instalacionDeportiva": {
+      "area": 12,
+      "descripcion": "Cancha multiproposito con graderia y una mini cancha de arena",
+      "graderia": true,
+      "tipoInstalacion": "Cancha multipróposito",
+      "ancho": 3,
+      "largo": 4,
+      "valorHora": 5000,
+      "id": "BAHRE"
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Noxus",
+      "id": "SO877",
+      "telefono": "302 228 9100",
+      "nombre": "Darius of Noxus"
+    },
+    "valorAlquiler": 30000,
+    "fechaHoraInicio": "2025-05-30T10:00",
+    "id": "AL441",
+    "fechaHoraFin": "2025-05-30T15:30"
+  },
+  {
+    "horas": 2,
+    "instalacionDeportiva": {
+      "area": 12,
+      "descripcion": "Cancha multiproposito con graderia y una mini cancha de arena",
+      "graderia": true,
+      "tipoInstalacion": "Cancha multipróposito",
+      "ancho": 3,
+      "largo": 4,
+      "valorHora": 5000,
+      "id": "BAHRE"
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Popayán, Cauca",
+      "id": "RAWRI",
+      "telefono": "302 272 9100",
+      "nombre": "Sol Pérez"
+    },
+    "valorAlquiler": 10000,
+    "fechaHoraInicio": "2025-05-30T07:04",
+    "id": "AL778",
+    "fechaHoraFin": "2025-05-30T09:04"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 3.24,
+      "descripcion": "Piscina olímpica para entrenamiento general",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 1.2,
+      "largo": 2.7,
+      "valorHora": 15000,
+      "id": "ID474",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Cra. 20 #3-22, Noxus",
+      "id": "SO877",
+      "telefono": "302 228 9100",
+      "nombre": "Darius of Noxus"
+    },
+    "valorAlquiler": 15000,
+    "fechaHoraInicio": "2025-06-27T10:05",
+    "id": "AL285",
+    "fechaHoraFin": "2025-06-27T11:00"
+  },
+  {
+    "horas": 1,
+    "instalacionDeportiva": {
+      "area": 7767,
+      "descripcion": "Prueba para piscina olimpica",
+      "tipoInstalacion": "Pisicina Olímpica",
+      "ancho": 86.3,
+      "largo": 90,
+      "valorHora": 15000,
+      "id": "SN016",
+      "olimpica": true
+    },
+    "socio": {
+      "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+      "id": "SO320",
+      "telefono": "312 443 2250",
+      "nombre": "Carlos Alberto Lozada"
+    },
+    "valorAlquiler": 15000,
+    "fechaHoraInicio": "2025-06-22T12:00",
+    "id": "AL396",
+    "fechaHoraFin": "2025-06-22T13:00"
+  }
+]

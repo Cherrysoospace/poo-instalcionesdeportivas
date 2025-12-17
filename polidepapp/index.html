@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vive Más</title>
+    <link rel="stylesheet" href="./resources/css/styles.css" />
+    <link rel="icon" href="./balltennis.ico" type="image/ico">
+    <script defer type="module" src="./resources/js/index.mjs"></script>
+  </head>
+
+  <body class="d-flex flex-column h-100 bg-light">
+    <header>
+      <!-- NavBar adaptado con estilo claro -->
+      <nav id="main-menu" class="navbar navbar-expand-lg bg-light" data-bs-theme="light">
+        <div class="container-fluid">
+          <a id="app-logo" class="navbar-brand" href=""><!-- Logo SVG desde index.mjs --></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarColor01">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="">Socios</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="" role="button" aria-haspopup="true" aria-expanded="false">Instalaciones</a>
+                <div class="dropdown-menu">
+                  <a class="dropdown-item" href="">Canchas de tenis</a>
+                  <a class="dropdown-item" href="">Canchas multipropósito</a>
+                  <a class="dropdown-item" href="">Piscinas</a>
+                  <div class="dropdown-divider"></div>
+                  <a class="dropdown-item" href="">Tipos de canchas</a>
+                  <a class="dropdown-item" href="">Todas las canchas</a>
+                </div>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="">Alquiler</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="">Informes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="">Acerca de...</a>
+              </li>
+            </ul>
+            <form class="d-flex">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="" role="button" aria-haspopup="true" aria-expanded="false">Usuarios</a>
+                  <div class="dropdown-menu" style="position: absolute; left: -90px">
+                    <a class="dropdown-item" href="">Nuevo usuario</a>
+                    <a class="dropdown-item" href="">Actualizar usuario</a>
+                    <a class="dropdown-item" href="">Cambiar contraseña</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="">Eliminar usuarios</a>
+                  </div>
+                </li>
+              </ul>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main role="main" class="flex-shrink-0 pt-1 background-main"></main>
+
+    <footer class="fixed-bottom">
+      <div class="container-fluid bg-dark">
+        <p class="text-center text-light mb-0 py-3">© 2025 - Instalaciones deportivas "Vive Más"</p>
+      </div>
+    </footer>
+  </body>
+
+</html>

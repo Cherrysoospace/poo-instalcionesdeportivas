@@ -1,0 +1,122 @@
+[
+  {
+    "area": 48.51,
+    "descripcion": "Cancha profesional de tennis en tierra batida",
+    "tipoInstalacion": "Tipo: Otros tipos de superficie",
+    "ancho": 6.3,
+    "largo": 7.7,
+    "valorHora": 7000,
+    "id": "EI43R",
+    "tipoCancha": "OTRO"
+  },
+  {
+    "area": 2.16,
+    "descripcion": "Cancha de entrenamiento con superficie de ladrillo",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 1.2,
+    "largo": 1.8,
+    "valorHora": 7000,
+    "id": "OGCF8",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 11.61,
+    "descripcion": "Cancha recreativa para tenis amateur en cemento",
+    "tipoInstalacion": "Tipo: Otros tipos de superficie",
+    "ancho": 2.7,
+    "largo": 4.3,
+    "valorHora": 7000,
+    "id": "VOKVO",
+    "tipoCancha": "OTRO"
+  },
+  {
+    "area": 25.2,
+    "descripcion": "Cancha de tenis en ladrillo inspirada en el iconico circuito de Monza",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 4.5,
+    "largo": 5.6,
+    "valorHora": 7000,
+    "id": "MONZA",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 65.7,
+    "descripcion": "Cancha clásica de tierra batida para torneos locales",
+    "tipoInstalacion": "Tipo: Otros tipos de superficie",
+    "ancho": 7.3,
+    "largo": 9,
+    "valorHora": 7000,
+    "id": "RAWRA",
+    "tipoCancha": "OTRO"
+  },
+  {
+    "area": 11.25,
+    "descripcion": "Cancha Tennis con superficie de ladrillo, perfecta para entrenamientos de corta duración.",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 2.5,
+    "largo": 4.5,
+    "valorHora": 7000,
+    "id": "I4NSX",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 4.5,
+    "descripcion": "Cancha de tennis basica, y no se que poner",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 1.5,
+    "largo": 3,
+    "valorHora": 7000,
+    "id": "VALVE",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 10.35,
+    "descripcion": "Cancha de tennis en cesped  grande para practicas de 3 horas o menos",
+    "tipoInstalacion": "Tipo: Cancha de tenis en césped",
+    "ancho": 2.3,
+    "largo": 4.5,
+    "valorHora": 7000,
+    "id": "55757",
+    "tipoCancha": "CESPED"
+  },
+  {
+    "area": 3.9099999999999997,
+    "descripcion": "dndjdnjdmdndcnfdn udnudnud ududhd",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 1.7,
+    "largo": 2.3,
+    "valorHora": 7000,
+    "id": "SN464",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 6.300000000000001,
+    "descripcion": "Cancha de ladrillo hermosa para competencias familiares",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 2.1,
+    "largo": 3,
+    "valorHora": 7000,
+    "id": "SN805",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 3.1500000000000004,
+    "descripcion": "Cancha tennis de ladrillo",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 1.5,
+    "largo": 2.1,
+    "valorHora": 7000,
+    "id": "SN143",
+    "tipoCancha": "LADRILLO"
+  },
+  {
+    "area": 8.4,
+    "descripcion": "Cancha de tennis en ladrillo para prácticas ocasionales.",
+    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+    "ancho": 2.1,
+    "largo": 4,
+    "valorHora": 10000,
+    "id": "ID491",
+    "tipoCancha": "LADRILLO"
+  }
+]

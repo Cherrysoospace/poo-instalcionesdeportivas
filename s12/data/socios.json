@@ -1,0 +1,86 @@
+[
+  {
+    "direccion": "Calle 72 #10-15, Bogotá D.C.",
+    "id": "S0020",
+    "telefono": "310 456 7890",
+    "nombre": "Laura Rodríguez"
+  },
+  {
+    "direccion": "Cra 12 #15-06, Buga, Valle del Cauca",
+    "id": "ABC22",
+    "telefono": "3007896541",
+    "nombre": "John D. Carmack"
+  },
+  {
+    "direccion": "Avenida 3N #34-15, Cali, Valle del Cauca",
+    "id": "00TTL",
+    "telefono": "300 665 8821",
+    "nombre": "María Fernanda Torres"
+  },
+  {
+    "direccion": "Calle 21 #11-03, Cali, Valle del Cuaca",
+    "id": "PQQD6",
+    "telefono": "315 445 6783",
+    "nombre": "Andrés Felipe Rincón"
+  },
+  {
+    "direccion": "Carrera 45 #102-33, Bogotá D.C.",
+    "id": "SO494",
+    "telefono": "310 456 7890",
+    "nombre": "Laura Camila Rodríguez"
+  },
+  {
+    "direccion": "Transversal 6 #9B-22, Barranquilla, Atlántico",
+    "id": "SO534",
+    "telefono": "311 443 2250",
+    "nombre": "Daniela Sofía Álvarez"
+  },
+  {
+    "direccion": "Carrera 9 #16-80, Manizales, Caldas",
+    "id": "SO452",
+    "telefono": "301 772 5493",
+    "nombre": "Santiago Andrés Pérez"
+  },
+  {
+    "direccion": "Calle 40 #23-12, Pereira, Risaralda",
+    "id": "SO612",
+    "telefono": "312 508 6671",
+    "nombre": "Valentina Ruiz Mejía Ramírez"
+  },
+  {
+    "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+    "id": "SO320",
+    "telefono": "312 443 2250",
+    "nombre": "Carlos Alberto Lozada"
+  },
+  {
+    "direccion": "Cra. 20 #3-22, Noxus",
+    "id": "SO877",
+    "telefono": "302 228 9100",
+    "nombre": "Darius of Noxus"
+  },
+  {
+    "direccion": "Cra. 20 #3-22, Demacia",
+    "id": "SO327",
+    "telefono": "302 228 9100",
+    "nombre": "Garen of Demacia"
+  },
+  {
+    "direccion": "Cra. 20 #3-22, Popayán, Cauca",
+    "id": "RAWRI",
+    "telefono": "302 272 9100",
+    "nombre": "Sol Pérez"
+  },
+  {
+    "direccion": "Calle 21 #11-03, Guacarí, Valle del Cuaca",
+    "id": "SO652",
+    "telefono": "301 772 5493, 300 665 8821",
+    "nombre": "Finnick Odair"
+  },
+  {
+    "direccion": "Carrera 45 #102-33, Bogotá D.C.",
+    "id": "SOCIO",
+    "telefono": "311 443 2250",
+    "nombre": "Marco Aurelio Lozada"
+  }
+]

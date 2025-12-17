@@ -1,0 +1,136 @@
+{
+    "data": [
+        {
+            "alquileres": [{
+                "horas": 3,
+                "instalacionDeportiva": {
+                    "area": 3.1500000000000004,
+                    "descripcion": "Cancha tennis de ladrillo",
+                    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                    "ancho": 1.5,
+                    "largo": 2.1,
+                    "valorHora": 7000,
+                    "id": "SN143",
+                    "tipoCancha": "LADRILLO"
+                },
+                "socio": {
+                    "direccion": "Carrera 21 #16-80, Manizales, Caldas",
+                    "id": "SO320",
+                    "telefono": "312 443 2250",
+                    "nombre": "Carlos Alberto Lozada"
+                },
+                "valorAlquiler": 21000,
+                "fechaHoraInicio": "2025-05-29T13:00",
+                "id": "AL387",
+                "fechaHoraFin": "2025-05-29T15:04"
+            }],
+            "cancha": {
+                "area": 3.1500000000000004,
+                "descripcion": "Cancha tennis de ladrillo",
+                "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                "ancho": 1.5,
+                "largo": 2.1,
+                "valorHora": 7000,
+                "id": "SN143",
+                "tipoCancha": "LADRILLO"
+            }
+        },
+        {
+            "alquileres": [
+                {
+                    "horas": 1,
+                    "instalacionDeportiva": {
+                        "area": 25.2,
+                        "descripcion": "Cancha de tenis en ladrillo inspirada en el iconico circuito de Monza",
+                        "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                        "ancho": 4.5,
+                        "largo": 5.6,
+                        "valorHora": 7000,
+                        "id": "MONZA",
+                        "tipoCancha": "LADRILLO"
+                    },
+                    "socio": {
+                        "direccion": "Calle 21 #11-03, Cali, Valle del Cuaca",
+                        "id": "PQQD6",
+                        "telefono": "315 445 6783",
+                        "nombre": "Andrés Felipe Rincón"
+                    },
+                    "valorAlquiler": 7000,
+                    "fechaHoraInicio": "2025-04-01T12:00",
+                    "id": "ZX1V2",
+                    "fechaHoraFin": "2025-04-01T13:00"
+                },
+                {
+                    "horas": 3,
+                    "instalacionDeportiva": {
+                        "area": 25.2,
+                        "descripcion": "Cancha de tenis en ladrillo inspirada en el iconico circuito de Monza",
+                        "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                        "ancho": 4.5,
+                        "largo": 5.6,
+                        "valorHora": 7000,
+                        "id": "MONZA",
+                        "tipoCancha": "LADRILLO"
+                    },
+                    "socio": {
+                        "direccion": "Carrera 45 #102-33, Bogotá D.C.",
+                        "id": "SO494",
+                        "telefono": "310 456 7890",
+                        "nombre": "Laura Camila Rodríguez"
+                    },
+                    "valorAlquiler": 21000,
+                    "fechaHoraInicio": "2025-05-23T13:00",
+                    "id": "AL221",
+                    "fechaHoraFin": "2025-05-23T16:00"
+                }
+            ],
+            "cancha": {
+                "area": 25.2,
+                "descripcion": "Cancha de tenis en ladrillo inspirada en el iconico circuito de Monza",
+                "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                "ancho": 4.5,
+                "largo": 5.6,
+                "valorHora": 7000,
+                "id": "MONZA",
+                "tipoCancha": "LADRILLO"
+            }
+        },
+        {
+            "alquileres": [{
+                "horas": 1,
+                "instalacionDeportiva": {
+                    "area": 2.16,
+                    "descripcion": "Cancha de entrenamiento con superficie de ladrillo",
+                    "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                    "ancho": 1.2,
+                    "largo": 1.8,
+                    "valorHora": 7000,
+                    "id": "OGCF8",
+                    "tipoCancha": "LADRILLO"
+                },
+                "socio": {
+                    "direccion": "Avenida 3N #34-15, Cali, Valle del Cauca",
+                    "id": "00TTL",
+                    "telefono": "300 665 8821",
+                    "nombre": "María Fernanda Torres"
+                },
+                "valorAlquiler": 7000,
+                "fechaHoraInicio": "2025-05-21T10:00",
+                "id": "AL594",
+                "fechaHoraFin": "2025-05-21T11:00"
+            }],
+            "cancha": {
+                "area": 2.16,
+                "descripcion": "Cancha de entrenamiento con superficie de ladrillo",
+                "tipoInstalacion": "Tipo: Cancha de tenis en ladrillo",
+                "ancho": 1.2,
+                "largo": 1.8,
+                "valorHora": 7000,
+                "id": "OGCF8",
+                "tipoCancha": "LADRILLO"
+            }
+        }
+    ],
+    "size": 3,
+    "message": "Alquileres de canchas Tennis de Ladrillo obtenidos con éxito"
+}

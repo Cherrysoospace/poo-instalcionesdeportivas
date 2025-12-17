@@ -1,0 +1,92 @@
+[
+  {
+    "area": 7.3500000000000005,
+    "descripcion": "Cancha Multipropósito inspirada en F1 Campeonato 1994",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 2.1,
+    "valorHora": 5000,
+    "largo": 3.5,
+    "id": "A2V36"
+  },
+  {
+    "area": 67.5,
+    "descripcion": "Cancha techada para fútbol sala y baloncesto",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 7.5,
+    "valorHora": 5000,
+    "largo": 9,
+    "id": "4BJNI"
+  },
+  {
+    "area": 42,
+    "descripcion": "Cancha comunitaria para voleibol y eventos recreativos",
+    "graderia": false,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 6,
+    "valorHora": 5000,
+    "largo": 7,
+    "id": "T40M5"
+  },
+  {
+    "area": 5.550000000000001,
+    "descripcion": "Cancha profesional para torneos múltiples, techada",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 1.5,
+    "valorHora": 5000,
+    "largo": 3.7,
+    "id": "UI8KY"
+  },
+  {
+    "area": 7.3500000000000005,
+    "descripcion": "Cancha Multipróposito con temática de F1 Campeonato de 2005",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 2.1,
+    "valorHora": 5000,
+    "largo": 3.5,
+    "id": "R25FA"
+  },
+  {
+    "area": 6.2,
+    "descripcion": "Cancha Multipropósito inspirada en el Monaco GP en el Campeonato F1 1984 ",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 2,
+    "valorHora": 5000,
+    "largo": 3.1,
+    "id": "G0RFK"
+  },
+  {
+    "area": 600,
+    "descripcion": "Cancha escolar de uso mixto al aire libre",
+    "graderia": false,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 15,
+    "valorHora": 5000,
+    "largo": 40,
+    "id": "VJ4CW"
+  },
+  {
+    "area": 4.25,
+    "descripcion": "Cancha multiproposito con graderia y una mini cancha de arena",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 1.7,
+    "valorHora": 5000,
+    "largo": 2.5,
+    "id": "SN874"
+  },
+  {
+    "area": 12,
+    "descripcion": "Cancha multiproposito con graderia y una mini cancha de arena",
+    "graderia": true,
+    "tipoInstalacion": "Cancha multipróposito",
+    "ancho": 3,
+    "valorHora": 5000,
+    "largo": 4,
+    "id": "BAHRE"
+  }
+]
